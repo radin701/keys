@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "KEYS — Music Studio",
+  "short_name": "KEYS",
+  "description": "Your personal digital music studio. Play piano, create beats, and mix music.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0b12",
+  "theme_color": "#8b5cf6",
+  "categories": ["music", "entertainment", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
